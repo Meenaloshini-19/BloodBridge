@@ -1,0 +1,47 @@
+You are to design and implement a full-stack web application prototype for a “Real-Time Blood Shortage Alert and Donor Mobilization System” with role-based access control (Donor, Hospital/Blood Bank, Admin).
+
+TECH STACK:
+- Frontend: HTML, CSS, JavaScript (preferably React for SPA)
+- Backend: Node.js + Express
+- Database: MongoDB (including geospatial queries for location-based donor matching)
+- Authentication: JWT-based authentication and role-based access control
+- Notifications: Simulate SMS, email, and web push (console log for prototype)
+
+CORE REQUIREMENTS & UI PAGES:
+
+1. LANDING & AUTHENTICATION
+- Landing page with brief intro and buttons for Login/Register for Donors, Hospitals, Admins.
+- Separate registration forms for Donors and Hospital/Blood Bank staff.
+- Login page for all roles (role-based dashboard routing after login).
+- Implement role-based access control from the start.
+
+2. DONOR DASHBOARD
+- Profile Management: View/update personal info, notification settings, and eligibility timer based on last donation.
+- Active Alerts Feed: Show nearby emergency requests matching donor’s blood type with "I can donate" or "Decline" buttons.
+- Donation History: Table or timeline of past donations with dates and next eligibility date.
+
+3. HOSPITAL/BLOOD BANK DASHBOARD
+- Raise Alert UI: Form to submit real-time blood requests (blood type, emergency level, units required).
+- Active Requests Management: Track open/fulfilled/pending requests, see donor responses.
+- Inventory View: Manage and update current blood stock by type.
+- Inter-Hospital Coordination: Request or approve sharing of blood units between hospitals.
+
+4. ADMIN DASHBOARD
+- User Management: View/edit/remove all registered donors and hospitals/staff.
+- System Monitoring: Show active alerts, donor response rates, inventory status.
+
+5. GENERAL SHARED UIs
+- Navigation/Header/Menu: Context-sensitive navigation for each role.
+- Settings: Notification preferences, profile updates, theme/language options.
+- Ensure that after login, each role sees only the UI/features assigned to their role.
+
+SECURITY & LOGIC
+- Secure JWT authentication.
+- Role-based route protection.
+- Donor eligibility logic (e.g., can only donate again after X days).
+- Simulated geolocation matching using MongoDB geospatial queries or coordinate distance logic.
+
+DELIVERABLE:
+- Fully working prototype where all role-specific flows are functional.
+- Seed data for donors, hospitals, and admins for quick testing.
+- Include basic styling for clarity and usability.
